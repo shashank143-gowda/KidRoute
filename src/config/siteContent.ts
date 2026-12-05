@@ -110,6 +110,8 @@ export interface VideoSlotConfig {
 export const siteContent = {
   brand: {
     name: 'KidRoute',
+    companyName: 'Zyncryo Technologies',
+    careersUrl: import.meta.env.VITE_CAREERS_URL || '',
     tagline: 'Every child. Every ride. Always safe.',
     description:
       'KidRoute connects school principals, parents, and bus drivers on one reassuring safety platform — live GPS tracking, QR boarding attendance, and instant notifications.',
@@ -118,6 +120,17 @@ export const siteContent = {
     whatsappNumber: import.meta.env.VITE_WHATSAPP_NUMBER || '917019058457',
     location: 'Bengaluru & Pan-India School Network',
     geoapifyCredit: 'Powered by Geoapify',
+  },
+
+  careers: {
+    badge: 'Zyncryo',
+    eyebrow: 'Careers at Zyncryo Technologies',
+    headline: "We're more than just a workplace. We build safer everyday journeys.",
+    description:
+      'Zyncryo Technologies is the team behind KidRoute. We bring together product engineers, designers, and school transport specialists dedicated to keeping every student ride safe and connected.',
+    emptyTitle: 'Currently no openings',
+    emptySubtitle:
+      'There are currently no open positions at Zyncryo Technologies. Check back soon, or share your resume for future engineering, product, and operations roles.',
   },
 
   nav: [
