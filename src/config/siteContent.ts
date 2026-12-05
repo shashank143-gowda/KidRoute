@@ -123,24 +123,14 @@ export const siteContent = {
   },
 
   careers: {
-    badge: 'We’re Hiring',
-    headline: 'Build safer journeys at Zyncryo Technologies',
+    badge: 'Zyncryo',
+    eyebrow: 'Careers at Zyncryo Technologies',
+    headline: "We're more than just a workplace. We build safer everyday journeys.",
     description:
-      'Zyncryo Technologies is the engineering team behind KidRoute. Join us to build reliable mobile, mapping, and real-time safety software for schools and families.',
-    openTeams: [
-      {
-        title: 'Frontend & Mobile Engineers',
-        detail: 'React, React Native, TypeScript, real-time GPS UI',
-      },
-      {
-        title: 'Backend & Telemetry Engineers',
-        detail: 'High-frequency location streams, alerts, Geoapify routing',
-      },
-      {
-        title: 'School Partnerships & Onboarding',
-        detail: 'Help principals and transport teams launch KidRoute smoothly',
-      },
-    ],
+      'Zyncryo Technologies is the team behind KidRoute. We bring together product engineers, designers, and school transport specialists dedicated to keeping every student ride safe and connected.',
+    emptyTitle: 'Currently no openings',
+    emptySubtitle:
+      'There are currently no open positions at Zyncryo Technologies. Check back soon, or share your resume for future engineering, product, and operations roles.',
   },
 
   nav: [
